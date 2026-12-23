@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>Poses</title><style>body{background:#5a7f86;font:12px monospace;color:#fff;margin:8px}div{display:inline-block;margin:2px;text-align:center}canvas{image-rendering:pixelated;display:block;zoom:2}.b canvas{zoom:1}</style><body><script type="module">
+import { sculpt } from '../src/body.js'; import { TEAMS, roster } from '../src/teams.js';
+const put = (c, n, cls = '') => { const d = document.createElement('div'); d.className = cls; d.append(c, n); document.body.append(d); };
+'stand ready run wall bump dive set load rise hit tip block hold toss cheer sad pose'.split(' ').forEach((p, i) => put(sculpt(TEAMS[i % 8].c, roster(i % 8)[i % 6], { pose: p, right: i % 3 !== 0 }), p));
+for (let s = 0; s < 6; s++) put(sculpt(TEAMS[5].c, roster(5)[1], { pose: 'run', step: s }), 'run' + s);
+document.body.append(document.createElement('br')); for (let t = 0; t < 4; t++) put(sculpt(TEAMS[t].c, roster(t)[3], { pose: ['pose', 'hit', 'block', 'bump'][t], k: 3, size: [230, 220] }), '', 'b');
+</script>
