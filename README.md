@@ -1,4 +1,4 @@
-# BIG KNEEPADS
+# MEGAVOLLEY
 
 ![The title on a lit board over a hall, with a spiker and a blocker at the net](media/card.jpg)
 
