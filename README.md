@@ -52,6 +52,10 @@ Gamepad: A to hit, X or B to touch. A phone gets two buttons, and you drag to mo
 On Rookie the spiker jumps by himself. On Rookie and Pro there are marks where the ball
 will come down and where to hit it. On Legend there are none.
 
+## Install it
+
+MEGAVOLLEY is an app: install it from the browser menu ("Install", or "Add to Home Screen" on a phone) and it opens in its own window, also without internet. `sw.js` lists the files it keeps; it is generated, and needs a rebuild when a file is added, renamed or removed.
+
 ## Run it locally
 
 No build and no dependencies, only a static server:

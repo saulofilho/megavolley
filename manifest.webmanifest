@@ -1,0 +1,19 @@
+{
+  "id": "/megavolley/",
+  "name": "MEGAVOLLEY",
+  "short_name": "MEGAVOLLEY",
+  "description": "An ode to Super Volleyball: pixel volleyball in the browser, seen from the side. Six a side, eight clubs, dig, set and spike.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "background_color": "#17112a",
+  "theme_color": "#17112a",
+  "categories": ["games", "sports"],
+  "icons": [
+    { "src": "icons/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
